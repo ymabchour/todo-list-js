@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="titleTasks">
+            <h2>Mes Tâches</h2>
+            <button id="addBtn">+</button>
+        </div>
+
+        <!-- Section pour ajouter une nouvelle tâche -->
+        <div id="addTaskSection">
+            <input type="text" id="taskTitle" placeholder="Nouvelle tâche...">
+            <input type="date" id="taskDate">
+            <button id="saveTaskBtn">Ajouter</button>
+        </div>
+     
+        <!-- Barre de filtres et de recherche -->
+        <div class="filters">
+            <!-- Boutons de filtrage --> 
+            <div class="filterBtns">
+                <button class="filterBtn active" data-filter="all">Tous</button>
+                <button class="filterBtn" data-filter="todo">À faire</button>
+                <button class="filterBtn" data-filter="done">Terminées</button>
+            </div>
+
+            <!-- Barre de recherche -->
+            <div class="searchBox">
+                <input type="text" id="searchInput" placeholder="Rechercher une tâche...">
+                <span class="material-symbols-outlined">search</span>
+
+            </div>
+        </div>
+
+        <!-- Conteneur où s'afficheront dynamiquement les tâches -->
+        <div id="tasksContainer" class="tasksContainer"></div>
+    </div>
+
+    <footer style="text-align:center; padding:10px; font-size:0.9rem; color:#555;">
+        <p>Développé par <strong>Youssef Mabchour</strong> —
+            <a href="https://github.com/ymabchour" target="_blank"
+                style="color:#5b4bff; text-decoration:none;">GitHub</a> |
+            <a href="https://www.linkedin.com/in/mabchour-youssef/" target="_blank"
+                style="color:#5b4bff; text-decoration:none;">LinkedIn</a>
+        </p>
+    </footer>
+
+
+    <script src="assets/script.js"></script>
+
+</body>
+
+</html>
