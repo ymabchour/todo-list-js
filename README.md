@@ -48,7 +48,7 @@ Elle permet d’ajouter, modifier, supprimer et marquer des tâches comme termin
 
 1. **Cloner ou télécharger** le projet :
    ```bash
-   git clone https://github.com/ymabchour/todolist.git
+   git clone https://github.com/ymabchour/todo-list-js.git
    ```
    ou simplement copier les fichiers `index.html` `assets\styles.css` `assets\script.js`.
 
