@@ -90,6 +90,8 @@ Elle permet d’ajouter, modifier, supprimer et marquer des tâches comme termin
 📅 Projet réalisé en 2025  
 💬 Développé à des fins d’apprentissage et de démonstration.
 
+hébérgé sous : https://ymabchour-todo-list.netlify.app/
+
 ---
 
 ## 🪪 Licence
